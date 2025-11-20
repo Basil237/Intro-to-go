@@ -1,0 +1,199 @@
+[2025-11-19 17:26:23.140] [50304] (engine.cpp:454): Created native engine, time: Wed Nov 19 17:26:23 2025 WAT, logPath: /home/basil/snap/discord/260/.config/discord/logs/, logLevel: 2
+[2025-11-19 17:26:23.141] [50304] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+[2025-11-19 17:26:23.141] [50304] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+[2025-11-19 17:26:23.141] [50304] (audio_processing_impl.cc:461): Injected APM submodules:
+Echo control factory: 1
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 1
+Render pre processor: 0
+[2025-11-19 17:26:23.143] [50304] (audio_processing_impl.cc:474): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.146] [50304] (transparent_mode.cc:240): AEC3 Transparent Mode: Legacy
+[2025-11-19 17:26:23.146] [50304] (echo_canceller3.cc:792): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+[2025-11-19 17:26:23.146] [50304] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.146] [50304] (adm_factory_default.cpp:105): Creating ADM on main thread
+[2025-11-19 17:26:23.147] [50304] (audio_device_buffer.cc:66): AudioDeviceBuffer::ctor
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:153): current platform is Linux
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:175): CreatePlatformSpecificObjects
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:945): PlatformAudioLayer
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:253): PulseAudio support is enabled.
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:258): Linux PulseAudio APIs will be utilized
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:300): AttachAudioBuffer
+[2025-11-19 17:26:23.147] [50304] (audio_device_buffer.cc:197): SetRecordingSampleRate(0)
+[2025-11-19 17:26:23.147] [50304] (audio_device_buffer.cc:203): SetPlayoutSampleRate(0)
+[2025-11-19 17:26:23.147] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(0)
+[2025-11-19 17:26:23.147] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(0)
+[2025-11-19 17:26:23.147] [50304] (audio_device_impl.cc:310): ActiveAudioLayer
+[2025-11-19 17:26:23.147] [50304] (adm_factory_default.cpp:105): Creating ADM on main thread
+[2025-11-19 17:26:23.153] [50304] (audio_device_buffer.cc:66): AudioDeviceBuffer::ctor
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:153): current platform is Linux
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:175): CreatePlatformSpecificObjects
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:945): PlatformAudioLayer
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:253): PulseAudio support is enabled.
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:258): Linux PulseAudio APIs will be utilized
+[2025-11-19 17:26:23.153] [50304] (audio_device_impl.cc:300): AttachAudioBuffer
+[2025-11-19 17:26:23.153] [50304] (audio_device_buffer.cc:197): SetRecordingSampleRate(0)
+[2025-11-19 17:26:23.153] [50304] (audio_device_buffer.cc:203): SetPlayoutSampleRate(0)
+[2025-11-19 17:26:23.153] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(0)
+[2025-11-19 17:26:23.153] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(0)
+[2025-11-19 17:26:23.153] [50304] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.AppliedInputVolume.*` histogram stats.
+[2025-11-19 17:26:23.153] [50304] (input_volume_stats_reporter.cc:98): Will not log any `WebRTC.Audio.Apm.RecommendedInputVolume.*` histogram stats.
+[2025-11-19 17:26:23.153] [50304] (audio_processing_impl.cc:461): Injected APM submodules:
+Echo control factory: 0
+Echo detector: 0
+Capture analyzer: 0
+Capture post processor: 0
+Render pre processor: 0
+[2025-11-19 17:26:23.153] [50304] (audio_processing_impl.cc:474): AudioProcessing: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 0 }, echo_canceller: { enabled: 0, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.154] [50304] (audio_engine.cpp:650): Creating audio engine: standard
+[2025-11-19 17:26:23.154] [50304] (audio_device_impl.cc:320): Init
+[2025-11-19 17:26:23.174] [50304] (audio_device_impl.cc:320): Init
+[2025-11-19 17:26:23.188] [50304] (audio_coding.cpp:158): Using software Opus decoder
+[2025-11-19 17:26:23.188] [50304] (audio_coding.cpp:175): Using software Opus encoder
+[2025-11-19 17:26:23.188] [50304] (audio_device_impl.cc:851): RegisterAudioCallback
+[2025-11-19 17:26:23.188] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:23.188] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:23.188] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:23.188] [50304] (audio_device_impl.cc:851): RegisterAudioCallback
+[2025-11-19 17:26:23.188] [50304] (audio_engine.cpp:213): Setting audio input device: 'default'
+[2025-11-19 17:26:23.188] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.188] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.188] [50304] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-11-19 17:26:23.189] [50304] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-11-19 17:26:23.189] [50304] (audio_device_impl.cc:529): output: 1
+[2025-11-19 17:26:23.189] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.189] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.189] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:23.189] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:23.189] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:23.189] [50304] (audio_engine.cpp:230): Setting audio output device: 'default'
+[2025-11-19 17:26:23.189] [50304] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-11-19 17:26:23.190] [50304] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-11-19 17:26:23.190] [50304] (audio_device_impl.cc:575): output: 1
+[2025-11-19 17:26:23.190] [50304] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-11-19 17:26:23.190] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-11-19 17:26:23.190] [50304] (audio_device_impl.cc:867): BuiltInAECIsAvailable
+[2025-11-19 17:26:23.190] [50304] (audio_device_generic.cc:32): BuiltInAECIsAvailable: Not supported on this platform
+[2025-11-19 17:26:23.190] [50304] (audio_device_impl.cc:870): output: 0
+[2025-11-19 17:26:23.190] [50304] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 0, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 0, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.191] [50304] (transparent_mode.cc:240): AEC3 Transparent Mode: Legacy
+[2025-11-19 17:26:23.191] [50304] (echo_canceller3.cc:792): AEC3 created with sample rate: 16000 Hz, num render channels: 1, num capture channels: 1
+[2025-11-19 17:26:23.191] [50304] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 0, level: Moderate }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.191] [50304] (clipping_predictor.cc:358): [AGC2] Clipping prediction disabled.
+[2025-11-19 17:26:23.191] [50304] (agc_manager_direct.cc:481): [agc] analog controller enabled: yes
+[2025-11-19 17:26:23.191] [50304] (agc_manager_direct.cc:484): [agc] Min mic level: 12 (overridden: no)
+[2025-11-19 17:26:23.191] [50304] (captured_audio_processor.cpp:192): SetNoiseCancellation: 0
+[2025-11-19 17:26:23.191] [50304] (audio_processing_impl.cc:673): AudioProcessing::ApplyConfig: AudioProcessing::Config{ pipeline: { maximum_internal_processing_rate: 48000, multi_channel_render: 0, multi_channel_capture: 0 }, pre_amplifier: { enabled: 0, fixed_gain_factor: 1 },capture_level_adjustment: { enabled: 0, pre_gain_factor: 1, post_gain_factor: 1, analog_mic_gain_emulation: { enabled: 0, initial_level: 255 }}, high_pass_filter: { enabled: 1 }, echo_canceller: { enabled: 1, mobile_mode: 0, enforce_high_pass_filtering: 1 }, noise_suppression: { enabled: 1, level: High }, transient_suppression: { enabled: 0 }, gain_controller1: { enabled: 1, mode: AdaptiveAnalog, target_level_dbfs: 3, compression_gain_db: 9, enable_limiter: 1, analog_gain_controller { enabled: 1, startup_min_volume: 0, clipped_level_min: 70, enable_digital_adaptive: 1, clipped_level_step: 15, clipped_ratio_threshold: 0.1, clipped_wait_frames: 300, clipping_predictor:  { enabled: 0, mode: 0, window_length: 5, reference_window_length: 5, reference_window_delay: 5, clipping_threshold: -1, crest_factor_margin: 3, use_predicted_step: 1 }}}, gain_controller2: { enabled: 0, fixed_digital: { gain_db: 0 }, adaptive_digital: { enabled: 1, headroom_db: 5, max_gain_db: 50, initial_gain_db: 15, max_gain_change_db_per_second: 6, max_output_noise_level_dbfs: -50 }, input_volume_control : { enabled 0}}
+[2025-11-19 17:26:23.191] [50304] (field_trial.cc:164): Setting field trial string:WebRTC-Audio-NetEqDecisionLogicConfig/reinit_after_expands:100/
+[2025-11-19 17:26:23.192] [50304] (discord.cpp:82): Long Execution Time for store 'Voice'. Task 'Discord' executed for 169.061ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetDeviceChangeCallback' queued for 128.941ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetVideoInputInitializationCallback' queued for 128.933ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetAudioInputInitializationCallback' queued for 128.939ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetAudioDeviceModuleErrorCallback' queued for 128.616ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetDuckingPreference' queued for 128.543ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetIdleJitterBufferFlush' queued for 128.549ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetNativeScreenSharePickerCallbacks' queued for 128.513ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetVideoCodecErrorCallback' queued for 128.518ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetSystemMicrophoneModeChangeCallback' queued for 128.512ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'GetAudioSubsystem' queued for 128.451ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetLoopbackPlaybackGainMultiplier' queued for 128.949ms
+[2025-11-19 17:26:23.195] [50304] (discord.cpp:78): Long Queue Time for store 'Voice'. Task 'SetVoiceFiltersFailedCallback' queued for 128.944ms
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:139): *** OnDevicesChanged:
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:140): * audioInput:
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:145): * audioOutput:
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:153): * videoInput:
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:155): - HP HD Webcam [Fixed]: HP HD Web (usb-0000:00:1a.0-1.3)
+[2025-11-19 17:26:23.195] [50304] (engine.cpp:715): Setting audio input device id: 'default'
+[2025-11-19 17:26:23.196] [50304] (audio_engine.cpp:213): Setting audio input device: 'default'
+[2025-11-19 17:26:23.196] [50304] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-11-19 17:26:23.196] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.196] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.196] [50304] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-11-19 17:26:23.196] [50304] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:529): output: 1
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.198] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.198] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:23.198] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:23.198] [50304] (audio_engine.cpp:230): Setting audio output device: 'default'
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-11-19 17:26:23.198] [50304] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-11-19 17:26:23.199] [50304] (audio_device_impl.cc:575): output: 1
+[2025-11-19 17:26:23.200] [50304] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-11-19 17:26:23.200] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:139): *** OnDevicesChanged:
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:140): * audioInput:
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:143): - default: Built-in Audio Analog Stereo ()
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:143): - Built-in Audio Analog Stereo ()
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:145): * audioOutput:
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:148): - default: Built-in Audio Analog Stereo ()
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:148): - Built-in Audio Analog Stereo ()
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:153): * videoInput:
+[2025-11-19 17:26:23.200] [50304] (engine.cpp:155): - HP HD Webcam [Fixed]: HP HD Web (usb-0000:00:1a.0-1.3)
+[2025-11-19 17:26:23.635] [50304] (engine.cpp:715): Setting audio input device id: 'default'
+[2025-11-19 17:26:23.635] [50304] (audio_engine.cpp:213): Setting audio input device: 'default'
+[2025-11-19 17:26:23.635] [50304] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-11-19 17:26:23.635] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.635] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.635] [50304] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-11-19 17:26:23.635] [50304] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:529): output: 1
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:23.636] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:23.636] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:23.636] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:23.636] [50304] (audio_engine.cpp:230): Setting audio output device: 'default'
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-11-19 17:26:23.636] [50304] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-11-19 17:26:23.638] [50304] (audio_device_impl.cc:575): output: 1
+[2025-11-19 17:26:23.638] [50304] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-11-19 17:26:23.638] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-11-19 17:26:23.638] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:23.638] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:23.638] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:23.638] [50304] (engine_audio_transport.cpp:659): EngineAudioTransport::SetSidechainCompression 1
+[2025-11-19 17:26:23.638] [50304] (engine_audio_transport.cpp:670): EngineAudioTransport::ApplySidechainCompressionSettings  threshold: -32.5 ratio: 0.433333
+[2025-11-19 17:26:24.307] [50304] (engine.cpp:715): Setting audio input device id: 'default'
+[2025-11-19 17:26:24.307] [50304] (audio_engine.cpp:213): Setting audio input device: 'default'
+[2025-11-19 17:26:24.307] [50304] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-11-19 17:26:24.307] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:24.307] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:24.307] [50304] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-11-19 17:26:24.308] [50304] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-11-19 17:26:24.312] [50304] (audio_device_impl.cc:529): output: 1
+[2025-11-19 17:26:24.312] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:24.312] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:24.312] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:24.312] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:24.312] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:24.312] [50304] (audio_engine.cpp:230): Setting audio output device: 'default'
+[2025-11-19 17:26:24.312] [50304] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-11-19 17:26:24.312] [50304] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-11-19 17:26:24.313] [50304] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-11-19 17:26:24.314] [50304] (audio_device_impl.cc:575): output: 1
+[2025-11-19 17:26:24.314] [50304] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-11-19 17:26:24.314] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(2)
+[2025-11-19 17:26:24.314] [50304] (engine.cpp:715): Setting audio input device id: 'default'
+[2025-11-19 17:26:24.314] [50304] (audio_engine.cpp:213): Setting audio input device: 'default'
+[2025-11-19 17:26:24.314] [50304] (audio_device_impl.cc:782): RecordingIsInitialized
+[2025-11-19 17:26:24.314] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:24.315] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:24.315] [50304] (audio_device_impl.cc:732): SetRecordingDevice(0)
+[2025-11-19 17:26:24.315] [50304] (audio_device_impl.cc:522): StereoRecordingIsAvailable
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:529): output: 1
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:534): SetStereoRecording(1)
+[2025-11-19 17:26:24.320] [50304] (audio_device_buffer.cc:217): SetRecordingChannels(2)
+[2025-11-19 17:26:24.320] [50304] (audio_mixer_manager_pulse_linux.cc:669): input device index has not been set
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:503): SetMicrophoneVolume(255)
+[2025-11-19 17:26:24.320] [50304] (audio_mixer_manager_pulse_linux.cc:575): input device index has not been set
+[2025-11-19 17:26:24.320] [50304] (audio_engine.cpp:230): Setting audio output device: 'default'
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:776): PlayoutIsInitialized
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:664): SetPlayoutDevice(0)
+[2025-11-19 17:26:24.320] [50304] (audio_device_impl.cc:568): StereoPlayoutIsAvailable
+[2025-11-19 17:26:24.325] [50304] (audio_device_impl.cc:575): output: 1
+[2025-11-19 17:26:24.325] [50304] (audio_device_impl.cc:580): SetStereoPlayout(1)
+[2025-11-19 17:26:24.325] [50304] (audio_device_buffer.cc:223): SetPlayoutChannels(2)

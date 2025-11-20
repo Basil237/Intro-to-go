@@ -1,0 +1,51 @@
+2025-11-19 14:19:33.241 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-11-19 14:19:33.649 [info] Started local extension host with pid 11559.
+2025-11-19 14:19:33.884 [info] Started initializing default profile extensions in extensions installation folder. file:///home/basil/.vscode/extensions
+2025-11-19 14:19:34.503 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/basil/.vscode/extensions
+2025-11-19 14:19:36.122 [info] MCP Registry configured: https://api.mcp.github.com
+2025-11-19 14:19:37.052 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-11-19 14:19:37.765 [info] [perf] Render performance baseline is 64ms
+2025-11-19 14:22:00.210 [error] [Extension Host] (node:11559) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-11-19 14:31:38.072 [error] Error: 5:2: expected declaration, found int
+	at handleResponse (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8582:40)
+	at handleMessage (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8392:11)
+	at processMessageQueue (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8407:13)
+	at Immediate.<anonymous> (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8383:11)
+	at process.processImmediate (node:internal/timers:485:21)
+2025-11-19 14:42:47.528 [error] Error: 7:12: expected operand, found '%' (and 1 more errors)
+	at handleResponse (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8582:40)
+	at handleMessage (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8392:11)
+	at processMessageQueue (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8407:13)
+	at Immediate.<anonymous> (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8383:11)
+	at process.processImmediate (node:internal/timers:485:21)
+2025-11-19 14:52:26.818 [error] Error: 6:4: expected declaration, found int
+	at handleResponse (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8582:40)
+	at handleMessage (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8392:11)
+	at processMessageQueue (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8407:13)
+	at Immediate.<anonymous> (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8383:11)
+	at process.processImmediate (node:internal/timers:485:21)
+2025-11-19 16:02:51.688 [info] ChatSessionStore: Migrating 0 chat sessions from storage service to file system
+2025-11-19 16:02:51.970 [info] Started local extension host with pid 37149.
+2025-11-19 16:02:53.500 [info] MCP Registry configured: https://api.mcp.github.com
+2025-11-19 16:02:53.954 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2025-11-19 16:02:55.405 [info] [perf] Render performance baseline is 68ms
+2025-11-19 16:03:20.691 [error] [Extension Host] (node:37149) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2025-11-19 16:05:34.673 [error] no package data for file:///home/basil/Desktop/go%20project/main.go: Error: no package data for file:///home/basil/Desktop/go%20project/main.go
+	at handleResponse (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8582:40)
+	at handleMessage (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8392:11)
+	at processMessageQueue (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8407:13)
+	at Immediate.<anonymous> (/home/basil/.vscode/extensions/golang.go-0.50.0/dist/goMain.js:8383:11)
+	at process.processImmediate (node:internal/timers:485:21)
+2025-11-19 16:16:36.542 [error] TreeError [DebugRepl] Tree input not set: Error: TreeError [DebugRepl] Tree input not set
+    at _g.C (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:434:29263)
+    at _g.updateChildren (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:434:29044)
+    at Rle.value (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:2628:33771)
+    at I.C (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2392)
+    at I.D (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2462)
+    at I.fire (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:29:2680)
+    at $De.setVisible (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:570:2730)
+    at vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:596:13950
+    at Array.map (<anonymous>)
+    at Td.setVisible (vscode-file://vscode-app/snap/code/213/usr/share/code/resources/app/out/vs/workbench/workbench.desktop.main.js:596:13941)

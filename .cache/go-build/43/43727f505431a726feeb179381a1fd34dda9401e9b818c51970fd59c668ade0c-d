@@ -1,0 +1,6 @@
+./amd64.go
+./arm64.go
+./i386.go
+./loong64.go
+./ppc64le.go
+./riscv64.go

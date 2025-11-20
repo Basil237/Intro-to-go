@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="org.gnome.Nautilus.desktop" score="18" last-seen="1763625996"/>
+    <application id="org.gnome.Settings.desktop" score="5" last-seen="1763555418"/>
+    <application id="org.gnome.Totem.desktop" score="0" last-seen="1763555915"/>
+    <application id="code_code.desktop" score="680" last-seen="1763627629"/>
+    <application id="firefox_firefox.desktop" score="9195" last-seen="1763627660"/>
+    <application id="org.gnome.Terminal.desktop" score="252.5" last-seen="1763627691"/>
+    <application id="discord_discord.desktop" score="4" last-seen="1763569618"/>
+    <application id="postman_postman.desktop" score="22" last-seen="1763569176"/>
+    <application id="org.gnome.TextEditor.desktop" score="863532.5" last-seen="1763555326"/>
+    <application id="apport-gtk.desktop" score="2" last-seen="1763559799"/>
+    <application id="update-manager.desktop" score="4" last-seen="1763626234"/>
+  </context>
+</application-state>

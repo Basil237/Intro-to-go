@@ -1,0 +1,10 @@
+2025/11/19-15:52:15.368 8a1b Creating DB /home/basil/snap/postman/360/.config/Postman/Partitions/cbaf9173-541e-4a25-88e6-3706d0cba18a/IndexedDB/file__0.indexeddb.leveldb since it was missing.
+2025/11/19-15:52:15.371 8a1b Reusing MANIFEST /home/basil/snap/postman/360/.config/Postman/Partitions/cbaf9173-541e-4a25-88e6-3706d0cba18a/IndexedDB/file__0.indexeddb.leveldb/MANIFEST-000001
+2025/11/19-15:52:15.416 8a5a Level-0 table #5: started
+2025/11/19-15:52:15.417 8a5a Level-0 table #5: 494 bytes OK
+2025/11/19-15:52:15.418 8a5a Delete type=0 #3
+2025/11/19-15:52:15.419 8a1a Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/11/19-15:52:15.489 8a1a Level-0 table #7: started
+2025/11/19-15:52:15.490 8a1a Level-0 table #7: 478 bytes OK
+2025/11/19-15:52:15.491 8a1a Delete type=0 #4
+2025/11/19-15:52:15.491 8a1a Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

@@ -1,0 +1,69 @@
+2025-11-19 14:22:00.410 [info] Tools environment: GOPATH=/home/basil/go, GOTOOLCHAIN=auto
+2025-11-19 14:22:00.410 [info] Installing 2 tools at /home/basil/go/bin
+2025-11-19 14:22:00.410 [info]   gopls
+2025-11-19 14:22:00.410 [info]   staticcheck
+2025-11-19 14:22:00.410 [info] 
+2025-11-19 14:24:13.286 [info] Installing golang.org/x/tools/gopls@latest (/home/basil/go/bin/gopls) SUCCEEDED
+2025-11-19 14:24:40.985 [info] Installing honnef.co/go/tools/cmd/staticcheck@latest (/home/basil/go/bin/staticcheck) SUCCEEDED
+2025-11-19 14:24:40.988 [info] 
+2025-11-19 14:24:40.989 [info] All tools successfully installed. You are ready to Go. :)
+2025-11-19 14:24:41.391 [info] Try to start language server - activation (enabled: true)
+2025-11-19 14:24:41.940 [info] Running language server gopls(v0.20.0/go1.24.10)
+2025-11-19 14:31:38.111 [info] Running checks...
+2025-11-19 14:31:38.111 [info] Starting linting the current package at /home/basil
+2025-11-19 14:31:38.348 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:31:38.348 [info] 
+2025-11-19 14:31:49.250 [info] Tools environment: GOPATH=/home/basil/go, GOTOOLCHAIN=auto
+2025-11-19 14:31:49.251 [info] Installing 1 tool at /home/basil/go/bin
+2025-11-19 14:31:49.251 [info]   dlv
+2025-11-19 14:31:49.251 [info] 
+2025-11-19 14:32:52.344 [info] Installing github.com/go-delve/delve/cmd/dlv@latest (/home/basil/go/bin/dlv) SUCCEEDED
+2025-11-19 14:32:52.345 [info] 
+2025-11-19 14:32:52.345 [info] All tools successfully installed. You are ready to Go. :)
+2025-11-19 14:35:33.982 [info] Running checks...
+2025-11-19 14:35:33.983 [info] Starting linting the current package at /home/basil
+2025-11-19 14:35:34.178 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:35:34.178 [info] 
+2025-11-19 14:42:47.568 [info] Running checks...
+2025-11-19 14:42:47.568 [info] Starting linting the current package at /home/basil
+2025-11-19 14:42:47.766 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:42:47.766 [info] 
+2025-11-19 14:43:44.125 [info] Running checks...
+2025-11-19 14:43:44.125 [info] Starting linting the current package at /home/basil
+2025-11-19 14:43:44.400 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:43:44.400 [info] 
+2025-11-19 14:52:26.867 [info] Running checks...
+2025-11-19 14:52:26.867 [info] Starting linting the current package at /home/basil
+2025-11-19 14:52:27.071 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:52:27.071 [info] 
+2025-11-19 14:54:25.728 [info] Running checks...
+2025-11-19 14:54:25.728 [info] Starting linting the current package at /home/basil
+2025-11-19 14:54:25.961 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 14:54:25.961 [info] 
+2025-11-19 14:54:41.411 [info] Fetching latest go developer survey
+2025-11-19 14:54:47.292 [info] Using fetched Go developer survey: v0.1.0
+2025-11-19 14:54:47.292 [info] Survey active from Tue Sep 09 2025 to Wed Oct 01 2025
+2025-11-19 15:01:45.479 [info] Running checks...
+2025-11-19 15:01:45.479 [info] Starting linting the current package at /home/basil
+2025-11-19 15:01:45.819 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 15:01:45.819 [info] 
+2025-11-19 15:05:39.634 [info] Running checks...
+2025-11-19 15:05:39.634 [info] Starting linting the current package at /home/basil
+2025-11-19 15:05:39.872 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 15:05:39.872 [info] 
+2025-11-19 15:06:36.986 [info] Running checks...
+2025-11-19 15:06:36.986 [info] Starting linting the current package at /home/basil
+2025-11-19 15:06:37.233 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 15:06:37.233 [info] 
+2025-11-19 16:00:07.991 [info] Running checks...
+2025-11-19 16:00:07.991 [info] Starting linting the current package at /home/basil
+2025-11-19 16:00:08.220 [info] /home/basil>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 16:00:08.220 [info] 
+2025-11-19 16:03:21.056 [info] Try to start language server - activation (enabled: true)
+2025-11-19 16:03:21.480 [info] Running language server gopls(v0.20.0/go1.24.10)
+2025-11-19 16:33:21.070 [info] Using cached Go developer survey: v0.1.0
+2025-11-19 16:33:21.070 [info] Survey active from Tue Sep 09 2025 to Wed Oct 01 2025
+2025-11-19 16:57:44.434 [info] Running checks...
+2025-11-19 16:57:44.435 [info] Starting linting the current package at /home/basil/Desktop/go project
+2025-11-19 16:57:44.636 [info] /home/basil/Desktop/go project>Finished running tool: /home/basil/go/bin/staticcheck
+2025-11-19 16:57:44.636 [info] 

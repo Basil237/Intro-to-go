@@ -1,0 +1,69 @@
+{
+  "Version": "24.04",
+  "OEM": {
+    "Vendor": "Hewlett-Packard",
+    "Product": "HP EliteBook Folio 9470m",
+    "Family": "103C_5336AN G=N L=BUS B=HP S=ELI"
+  },
+  "BIOS": {
+    "Vendor": "Hewlett-Packard",
+    "Version": "68IBD Ver. F.48"
+  },
+  "Arch": "amd64",
+  "HwCap": "x86-64-v2",
+  "GPU": [
+    {
+      "Vendor": "8086",
+      "Model": "0166"
+    }
+  ],
+  "RAM": 8,
+  "Disks": [
+    256.1
+  ],
+  "Partitions": [
+    243.9,
+    1.1
+  ],
+  "Screens": [
+    {
+      "Size": "310mmx170mm",
+      "Resolution": "1366x768",
+      "Frequency": "59.80"
+    }
+  ],
+  "Autologin": false,
+  "LivePatch": false,
+  "Session": {
+    "DE": "ubuntu:GNOME",
+    "Name": "ubuntu",
+    "Type": "wayland"
+  },
+  "Language": "en_US",
+  "Timezone": "Africa/Douala",
+  "Install": {
+    "Type": "Flutter",
+    "OEM": false,
+    "Media": "Ubuntu 24.04.3 LTS",
+    "Stages": {
+      "32": "locale",
+      "47": "accessibility",
+      "78": "keyboard",
+      "93": "network",
+      "99": "tryOrInstall",
+      "110": "sourceSelection",
+      "123": "codecsAndDrivers",
+      "267": "storage",
+      "513": "identity",
+      "544": "timezone",
+      "558": "confirm",
+      "565": "install",
+      "1396": "done"
+    },
+    "Language": "en",
+    "Minimal": false,
+    "RestrictedAddons": false,
+    "PartitionMethod": "manual",
+    "UseActiveDirectory": false
+  }
+}

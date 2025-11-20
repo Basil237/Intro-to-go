@@ -1,0 +1,8 @@
+[2025-Nov-19 17:26:42.895 +01:00][50288:50288][info ] Logging initialized
+[2025-Nov-19 17:26:42.895 +01:00][50288:50288][info ] Initializing krisp SDK...
+[2025-Nov-19 17:26:42.895 +01:00][50288:50288][info ] DoKrispInitialize
+[2025-Nov-19 17:26:43.529 +01:00][50288:50288][info ] LoadDynamicKrisp
+[2025-Nov-19 17:26:43.529 +01:00][50288:50288][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Nov-19 17:26:43.529 +01:00][50288:50288][info ] Initializing Krisp SDK in PID 50288, addr 0x7c34a1cbcf90
+[2025-Nov-19 17:26:43.530 +01:00][50288:50288][info ] Initialized Krisp SDK successfully
+[2025-Nov-19 17:26:43.530 +01:00][50288:50288][info ] Krisp SDK initialized

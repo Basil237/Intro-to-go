@@ -1,0 +1,873 @@
+[Info  - 2:24:42 PM] 2025/11/19 14:24:42 Created View (#1)
+	directory=/home/basil
+	view_type="AdHoc"
+	root_dir="file:///home/basil"
+	go_version="go version go1.22.2 linux/amd64"
+	build_flags=[]
+	env={GOOS:linux GOARCH:amd64 GOCACHE:/home/basil/.cache/go-build GOMODCACHE:/home/basil/go/pkg/mod GOPATH:/home/basil/go GOPRIVATE: GOFLAGS: GO111MODULE: GOTOOLCHAIN:auto GOROOT:/usr/lib/go-1.22 GoVersion:22 GoVersionOutput:go version go1.22.2 linux/amd64
+ ExplicitGOWORK: EffectiveGOPACKAGESDRIVER:}
+	env_overlay=[]
+
+[Info  - 2:24:42 PM] 2025/11/19 14:24:42 go/packages.Load #1
+	view_id="1"
+	snapshot=0
+	directory=/home/basil
+	query=[./ builtin]
+	packages=2
+	duration=48.886096ms
+
+[Info  - 2:24:42 PM] 2025/11/19 14:24:42 go/packages.Load #3
+	view_id="1"
+	snapshot=1
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=275.174857ms
+
+[Info  - 2:24:42 PM] 2025/11/19 14:24:42 go/packages.Load #2
+	view_id="1"
+	snapshot=1
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=296.404758ms
+
+[Error - 2:24:53 PM] 2025/11/19 14:24:53 imports fixes: allImportsFixes: /home/basil/main.go:3:4: missing import path
+	file="/home/basil/main.go"
+
+[Error - 2:24:53 PM] 2025/11/19 14:24:53 imports fixes: allImportsFixes: /home/basil/main.go:3:5: missing import path
+	file="/home/basil/main.go"
+
+[Error - 2:24:54 PM] 2025/11/19 14:24:54 imports fixes: allImportsFixes: /home/basil/main.go:3:4: missing import path
+	file="/home/basil/main.go"
+
+[Error - 2:24:55 PM] 2025/11/19 14:24:55 imports fixes: allImportsFixes: /home/basil/main.go:3:5: missing import path
+	file="/home/basil/main.go"
+
+[Info  - 2:25:12 PM] 2025/11/19 14:25:12 background imports cache refresh starting
+
+[Info  - 2:25:12 PM] 2025/11/19 14:25:12 background refresh finished after 8.341242ms
+
+[Error - 2:29:06 PM] 2025/11/19 14:29:06 imports fixes: allImportsFixes: /home/basil/main.go:2:11: expected ')', found 'EOF' (and 1 more errors)
+	file="/home/basil/main.go"
+
+[Error - 2:29:06 PM] 2025/11/19 14:29:06 imports fixes: allImportsFixes: /home/basil/main.go:2:10: expected ';', found 'EOF' (and 1 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 2:29:24 PM] 2025/11/19 14:29:24 go/packages.Load #4
+	view_id="1"
+	snapshot=17
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=133.218698ms
+
+[Info  - 2:29:24 PM] 2025/11/19 14:29:24 go/packages.Load #5
+	view_id="1"
+	snapshot=17
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=122.95861ms
+
+[Info  - 2:29:25 PM] 2025/11/19 14:29:25 go/packages.Load #6
+	view_id="1"
+	snapshot=18
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=125.141271ms
+
+[Error - 2:29:25 PM] 2025/11/19 14:29:25 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 2:29:25 PM] 2025/11/19 14:29:25 go/packages.Load #7
+	view_id="1"
+	snapshot=18
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=122.661119ms
+
+[Info  - 2:29:26 PM] 2025/11/19 14:29:26 go/packages.Load #8
+	view_id="1"
+	snapshot=19
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=116.273438ms
+
+[Error - 2:29:26 PM] 2025/11/19 14:29:26 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 2:29:26 PM] 2025/11/19 14:29:26 go/packages.Load #9
+	view_id="1"
+	snapshot=19
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=112.197904ms
+
+[Info  - 2:29:27 PM] 2025/11/19 14:29:27 go/packages.Load #10
+	view_id="1"
+	snapshot=20
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=237.344423ms
+
+[Info  - 2:29:27 PM] 2025/11/19 14:29:27 go/packages.Load #11
+	view_id="1"
+	snapshot=20
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=252.910443ms
+
+[Info  - 2:29:54 PM] 2025/11/19 14:29:54 background imports cache refresh starting
+
+[Info  - 2:29:54 PM] 2025/11/19 14:29:54 background refresh finished after 269.551µs
+
+[Error - 2:31:38 PM] 2025/11/19 14:31:38 imports fixes: allImportsFixes: /home/basil/main.go:5:2: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:31:38 PM] Request textDocument/formatting failed.
+  Message: 5:2: expected declaration, found int
+  Code: 0 
+[Error - 2:34:55 PM] 2025/11/19 14:34:55 imports fixes: allImportsFixes: /home/basil/main.go:5:2: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:34:55 PM] 2025/11/19 14:34:55 imports fixes: allImportsFixes: /home/basil/main.go:5:2: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:34:58 PM] 2025/11/19 14:34:58 imports fixes: allImportsFixes: /home/basil/main.go:5:2: expected declaration, found main
+	file="/home/basil/main.go"
+
+[Error - 2:35:08 PM] Request textDocument/inlayHint failed.
+  Message: getting file for InlayHint: context canceled
+  Code: 0 
+[Info  - 2:35:08 PM] 2025/11/19 14:35:08 go/packages.Load #17
+	view_id="1"
+	snapshot=150
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=177.427658ms
+
+[Info  - 2:35:08 PM] 2025/11/19 14:35:08 go/packages.Load #16
+	view_id="1"
+	snapshot=150
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=177.487484ms
+
+[Info  - 2:35:09 PM] 2025/11/19 14:35:09 go/packages.Load #27
+	view_id="1"
+	snapshot=163
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=26.848346ms
+
+[Info  - 2:35:09 PM] 2025/11/19 14:35:09 go/packages.Load #37
+	view_id="1"
+	snapshot=173
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.671656ms
+
+[Info  - 2:35:26 PM] 2025/11/19 14:35:26 go/packages.Load #38
+	view_id="1"
+	snapshot=174
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=237.681679ms
+
+[Info  - 2:35:26 PM] 2025/11/19 14:35:26 go/packages.Load #39
+	view_id="1"
+	snapshot=174
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=218.207185ms
+
+[Info  - 2:36:03 PM] 2025/11/19 14:36:03 background imports cache refresh starting
+
+[Info  - 2:36:03 PM] 2025/11/19 14:36:03 background refresh finished after 290.83µs
+
+[Info  - 2:38:57 PM] 2025/11/19 14:38:57 go/packages.Load #54
+	view_id="1"
+	snapshot=238
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.927389ms
+
+[Info  - 2:38:57 PM] 2025/11/19 14:38:57 go/packages.Load #55
+	view_id="1"
+	snapshot=239
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.666736ms
+
+[Info  - 2:38:57 PM] 2025/11/19 14:38:57 go/packages.Load #56
+	view_id="1"
+	snapshot=240
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.780483ms
+
+[Info  - 2:38:57 PM] 2025/11/19 14:38:57 go/packages.Load #57
+	view_id="1"
+	snapshot=241
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=27.573075ms
+
+[Info  - 2:39:42 PM] 2025/11/19 14:39:42 go/packages.Load #58
+	view_id="1"
+	snapshot=258
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=31.620324ms
+
+[Info  - 2:39:42 PM] 2025/11/19 14:39:42 go/packages.Load #59
+	view_id="1"
+	snapshot=258
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=31.020367ms
+
+[Info  - 2:39:42 PM] 2025/11/19 14:39:42 go/packages.Load #60
+	view_id="1"
+	snapshot=259
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=29.41728ms
+
+[Info  - 2:39:42 PM] 2025/11/19 14:39:42 go/packages.Load #61
+	view_id="1"
+	snapshot=259
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=34.360936ms
+
+[Info  - 2:39:43 PM] 2025/11/19 14:39:43 go/packages.Load #63
+	view_id="1"
+	snapshot=260
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=27.848278ms
+
+[Info  - 2:39:43 PM] 2025/11/19 14:39:43 go/packages.Load #62
+	view_id="1"
+	snapshot=260
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=30.059895ms
+
+[Info  - 2:39:43 PM] 2025/11/19 14:39:43 go/packages.Load #64
+	view_id="1"
+	snapshot=261
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=139.124848ms
+
+[Info  - 2:39:43 PM] 2025/11/19 14:39:43 go/packages.Load #65
+	view_id="1"
+	snapshot=261
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=139.358497ms
+
+[Info  - 2:39:54 PM] 2025/11/19 14:39:54 go/packages.Load #66
+	view_id="1"
+	snapshot=272
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=126.813597ms
+
+[Info  - 2:39:54 PM] 2025/11/19 14:39:54 go/packages.Load #67
+	view_id="1"
+	snapshot=272
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=121.099417ms
+
+[Error - 2:40:03 PM] Request textDocument/inlayHint failed.
+  Message: getting file for InlayHint: context canceled
+  Code: 0 
+[Info  - 2:40:03 PM] 2025/11/19 14:40:03 go/packages.Load #70
+	view_id="1"
+	snapshot=274
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=130.119664ms
+
+[Error - 2:40:03 PM] 2025/11/19 14:40:03 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 2:40:03 PM] 2025/11/19 14:40:03 go/packages.Load #71
+	view_id="1"
+	snapshot=274
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=131.986139ms
+
+[Info  - 2:40:03 PM] 2025/11/19 14:40:03 go/packages.Load #72
+	view_id="1"
+	snapshot=275
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=229.847062ms
+
+[Info  - 2:40:03 PM] 2025/11/19 14:40:03 go/packages.Load #73
+	view_id="1"
+	snapshot=275
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=224.81937ms
+
+[Info  - 2:40:22 PM] 2025/11/19 14:40:22 background imports cache refresh starting
+
+[Info  - 2:40:22 PM] 2025/11/19 14:40:22 background refresh finished after 145.895µs
+
+[Error - 2:41:00 PM] 2025/11/19 14:41:00 imports fixes: allImportsFixes: /home/basil/main.go:5:7: expected '(', found newline (and 2 more errors)
+	file="/home/basil/main.go"
+
+[Error - 2:41:01 PM] 2025/11/19 14:41:01 imports fixes: allImportsFixes: /home/basil/main.go:5:10: expected '(', found newline (and 2 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 2:41:29 PM] 2025/11/19 14:41:29 background imports cache refresh starting
+
+[Info  - 2:41:29 PM] 2025/11/19 14:41:29 background refresh finished after 143.444µs
+
+[Info  - 2:42:29 PM] 2025/11/19 14:42:29 background imports cache refresh starting
+
+[Info  - 2:42:29 PM] 2025/11/19 14:42:29 background refresh finished after 126.059µs
+
+[Error - 2:42:47 PM] 2025/11/19 14:42:47 imports fixes: allImportsFixes: /home/basil/main.go:7:12: expected operand, found '%' (and 5 more errors)
+	file="/home/basil/main.go"
+
+[Error - 2:42:47 PM] Request textDocument/formatting failed.
+  Message: 7:12: expected operand, found '%' (and 1 more errors)
+  Code: 0 
+[Error - 2:42:57 PM] 2025/11/19 14:42:57 imports fixes: allImportsFixes: /home/basil/main.go:7:12: expected operand, found '%' (and 5 more errors)
+	file="/home/basil/main.go"
+
+[Error - 2:43:36 PM] 2025/11/19 14:43:36 imports fixes: allImportsFixes: /home/basil/main.go:8:1: expected operand, found '}' (and 5 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 2:44:06 PM] 2025/11/19 14:44:06 background imports cache refresh starting
+
+[Info  - 2:44:06 PM] 2025/11/19 14:44:06 background refresh finished after 258.673µs
+
+[Error - 2:47:49 PM] 2025/11/19 14:47:49 imports fixes: allImportsFixes: /home/basil/main.go:6:31: missing ',' before newline in argument list (and 6 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 2:48:21 PM] 2025/11/19 14:48:21 background imports cache refresh starting
+
+[Info  - 2:48:21 PM] 2025/11/19 14:48:21 background refresh finished after 261.98µs
+
+[Info  - 2:48:56 PM] 2025/11/19 14:48:56 background imports cache refresh starting
+
+[Info  - 2:48:56 PM] 2025/11/19 14:48:56 background refresh finished after 143.785µs
+
+[Error - 2:51:22 PM] 2025/11/19 14:51:22 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:51:24 PM] 2025/11/19 14:51:24 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:52:26 PM] 2025/11/19 14:52:26 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:52:26 PM] Request textDocument/formatting failed.
+  Message: 6:4: expected declaration, found int
+  Code: 0 
+[Error - 2:52:59 PM] 2025/11/19 14:52:59 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:53:00 PM] 2025/11/19 14:53:00 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:53:01 PM] 2025/11/19 14:53:01 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:53:01 PM] 2025/11/19 14:53:01 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:53:01 PM] 2025/11/19 14:53:01 imports fixes: allImportsFixes: /home/basil/main.go:6:4: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Error - 2:53:03 PM] 2025/11/19 14:53:03 imports fixes: allImportsFixes: /home/basil/main.go:6:1: expected declaration, found int
+	file="/home/basil/main.go"
+
+[Info  - 2:53:21 PM] 2025/11/19 14:53:21 go/packages.Load #74
+	view_id="1"
+	snapshot=500
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=131.140968ms
+
+[Info  - 2:53:21 PM] 2025/11/19 14:53:21 go/packages.Load #75
+	view_id="1"
+	snapshot=500
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=130.335617ms
+
+[Error - 2:53:30 PM] 2025/11/19 14:53:30 imports fixes: allImportsFixes: /home/basil/main.go:3:11: missing import path
+	file="/home/basil/main.go"
+
+[Error - 2:53:42 PM] 2025/11/19 14:53:42 imports fixes: allImportsFixes: /home/basil/main.go:4:5: missing import path (and 3 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 2:53:47 PM] 2025/11/19 14:53:47 background imports cache refresh starting
+
+[Info  - 2:53:47 PM] 2025/11/19 14:53:47 background refresh finished after 115.981µs
+
+[Error - 2:53:48 PM] 2025/11/19 14:53:48 imports fixes: allImportsFixes: /home/basil/main.go:4:5: missing import path
+	file="/home/basil/main.go"
+
+[Info  - 2:54:17 PM] 2025/11/19 14:54:17 go/packages.Load #76
+	view_id="1"
+	snapshot=517
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=129.263664ms
+
+[Info  - 2:54:17 PM] 2025/11/19 14:54:17 go/packages.Load #77
+	view_id="1"
+	snapshot=517
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=121.760719ms
+
+[Info  - 2:54:55 PM] 2025/11/19 14:54:55 background imports cache refresh starting
+
+[Info  - 2:54:55 PM] 2025/11/19 14:54:55 background refresh finished after 66.358µs
+
+[Info  - 2:56:20 PM] 2025/11/19 14:56:20 background imports cache refresh starting
+
+[Info  - 2:56:20 PM] 2025/11/19 14:56:20 background refresh finished after 300.878µs
+
+[Info  - 2:57:20 PM] 2025/11/19 14:57:20 background imports cache refresh starting
+
+[Info  - 2:57:20 PM] 2025/11/19 14:57:20 background refresh finished after 278.176µs
+
+[Info  - 2:59:34 PM] 2025/11/19 14:59:34 background imports cache refresh starting
+
+[Info  - 2:59:34 PM] 2025/11/19 14:59:34 background refresh finished after 181.387µs
+
+[Error - 3:00:07 PM] 2025/11/19 15:00:07 imports fixes: allImportsFixes: /home/basil/main.go:7:9: expected type, found newline
+	file="/home/basil/main.go"
+
+[Info  - 3:00:09 PM] 2025/11/19 15:00:09 background imports cache refresh starting
+
+[Info  - 3:00:09 PM] 2025/11/19 15:00:09 background refresh finished after 298.806µs
+
+[Info  - 3:00:41 PM] 2025/11/19 15:00:41 background imports cache refresh starting
+
+[Info  - 3:00:41 PM] 2025/11/19 15:00:41 background refresh finished after 356.612µs
+
+[Error - 3:00:59 PM] 2025/11/19 15:00:59 imports fixes: allImportsFixes: /home/basil/main.go:10:9: expected type, found newline
+	file="/home/basil/main.go"
+
+[Info  - 3:01:28 PM] 2025/11/19 15:01:28 background imports cache refresh starting
+
+[Info  - 3:01:28 PM] 2025/11/19 15:01:28 background refresh finished after 128.102µs
+
+[Error - 3:01:41 PM] 2025/11/19 15:01:41 signature help failed: cannot get type for Fun *ast.SelectorExpr (&{fmt Println})
+	position=13:13
+
+[Error - 3:01:45 PM] Request textDocument/inlayHint failed.
+  Message: getting file for InlayHint: context canceled
+  Code: 0 
+[Info  - 3:01:45 PM] 2025/11/19 15:01:45 go/packages.Load #81
+	view_id="1"
+	snapshot=734
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=360.088586ms
+
+[Info  - 3:01:45 PM] 2025/11/19 15:01:45 go/packages.Load #80
+	view_id="1"
+	snapshot=734
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=392.406986ms
+
+[Info  - 3:01:58 PM] 2025/11/19 15:01:58 background imports cache refresh starting
+
+[Info  - 3:01:58 PM] 2025/11/19 15:01:58 background refresh finished after 459.221µs
+
+[Info  - 3:03:28 PM] 2025/11/19 15:03:28 go/packages.Load #96
+	view_id="1"
+	snapshot=863
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=21.497162ms
+
+[Info  - 3:03:28 PM] 2025/11/19 15:03:28 go/packages.Load #97
+	view_id="1"
+	snapshot=864
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=21.347036ms
+
+[Info  - 3:03:28 PM] 2025/11/19 15:03:28 go/packages.Load #107
+	view_id="1"
+	snapshot=874
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=26.079205ms
+
+[Error - 3:03:35 PM] 2025/11/19 15:03:35 no completions found: getting file file:///home/basil/main.go for Completion: <nil> (package completions: invalid position for package completion: cursor in non-matching ident)
+	position=0:2
+
+[Error - 3:03:40 PM] 2025/11/19 15:03:40 no completions found: getting file file:///home/basil/main.go for Completion: <nil> (package completions: invalid position for package completion: cursor in non-matching ident)
+	position=0:6
+
+[Info  - 3:03:43 PM] 2025/11/19 15:03:43 go/packages.Load #108
+	view_id="1"
+	snapshot=887
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=26.826124ms
+
+[Info  - 3:03:43 PM] 2025/11/19 15:03:43 go/packages.Load #109
+	view_id="1"
+	snapshot=887
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.727035ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #110
+	view_id="1"
+	snapshot=888
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=28.625503ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #111
+	view_id="1"
+	snapshot=888
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=34.409003ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #113
+	view_id="1"
+	snapshot=889
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=27.559253ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #112
+	view_id="1"
+	snapshot=889
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=29.331387ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #114
+	view_id="1"
+	snapshot=890
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=134.433113ms
+
+[Info  - 3:03:44 PM] 2025/11/19 15:03:44 go/packages.Load #115
+	view_id="1"
+	snapshot=890
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=137.728252ms
+
+[Info  - 3:03:53 PM] 2025/11/19 15:03:53 go/packages.Load #116
+	view_id="1"
+	snapshot=903
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=124.682094ms
+
+[Info  - 3:03:53 PM] 2025/11/19 15:03:53 go/packages.Load #117
+	view_id="1"
+	snapshot=903
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=119.233853ms
+
+[Info  - 3:03:54 PM] 2025/11/19 15:03:54 go/packages.Load #118
+	view_id="1"
+	snapshot=904
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=134.335493ms
+
+[Error - 3:03:54 PM] 2025/11/19 15:03:54 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:03:54 PM] 2025/11/19 15:03:54 go/packages.Load #119
+	view_id="1"
+	snapshot=904
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=126.3449ms
+
+[Info  - 3:03:55 PM] 2025/11/19 15:03:55 go/packages.Load #120
+	view_id="1"
+	snapshot=905
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=123.564052ms
+
+[Error - 3:03:55 PM] 2025/11/19 15:03:55 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:03:55 PM] 2025/11/19 15:03:55 go/packages.Load #121
+	view_id="1"
+	snapshot=905
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=119.332994ms
+
+[Info  - 3:03:55 PM] 2025/11/19 15:03:55 go/packages.Load #122
+	view_id="1"
+	snapshot=906
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=118.398822ms
+
+[Error - 3:03:55 PM] 2025/11/19 15:03:55 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:03:55 PM] 2025/11/19 15:03:55 go/packages.Load #123
+	view_id="1"
+	snapshot=906
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=130.105359ms
+
+[Info  - 3:04:02 PM] 2025/11/19 15:04:02 go/packages.Load #124
+	view_id="1"
+	snapshot=907
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=118.719593ms
+
+[Error - 3:04:02 PM] 2025/11/19 15:04:02 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:04:02 PM] 2025/11/19 15:04:02 go/packages.Load #125
+	view_id="1"
+	snapshot=907
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=110.83703ms
+
+[Info  - 3:04:02 PM] 2025/11/19 15:04:02 go/packages.Load #126
+	view_id="1"
+	snapshot=908
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=122.526559ms
+
+[Error - 3:04:02 PM] 2025/11/19 15:04:02 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:04:02 PM] 2025/11/19 15:04:02 go/packages.Load #127
+	view_id="1"
+	snapshot=908
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=134.27836ms
+
+[Info  - 3:04:03 PM] 2025/11/19 15:04:03 go/packages.Load #128
+	view_id="1"
+	snapshot=909
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=108.045972ms
+
+[Info  - 3:04:03 PM] 2025/11/19 15:04:03 go/packages.Load #129
+	view_id="1"
+	snapshot=909
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=115.045703ms
+
+[Info  - 3:04:04 PM] 2025/11/19 15:04:04 go/packages.Load #131
+	view_id="1"
+	snapshot=911
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=105.025912ms
+
+[Error - 3:04:04 PM] 2025/11/19 15:04:04 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 3:04:04 PM] 2025/11/19 15:04:04 go/packages.Load #132
+	view_id="1"
+	snapshot=911
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=119.117953ms
+
+[Info  - 3:04:04 PM] 2025/11/19 15:04:04 go/packages.Load #133
+	view_id="1"
+	snapshot=912
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=195.433935ms
+
+[Info  - 3:04:04 PM] 2025/11/19 15:04:04 go/packages.Load #134
+	view_id="1"
+	snapshot=912
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=194.981098ms
+
+[Error - 3:04:12 PM] 2025/11/19 15:04:12 imports fixes: allImportsFixes: /home/basil/main.go:5:11: expected '(', found newline (and 2 more errors)
+	file="/home/basil/main.go"
+
+[Error - 3:04:13 PM] 2025/11/19 15:04:13 imports fixes: allImportsFixes: /home/basil/main.go:5:12: expected '(', found newline (and 2 more errors)
+	file="/home/basil/main.go"
+
+[Info  - 3:04:21 PM] 2025/11/19 15:04:21 background imports cache refresh starting
+
+[Info  - 3:04:21 PM] 2025/11/19 15:04:21 background refresh finished after 1.262324ms
+
+[Error - 3:04:51 PM] 2025/11/19 15:04:51 imports fixes: allImportsFixes: /home/basil/main.go:9:10: expected type, found newline
+	file="/home/basil/main.go"
+
+[Info  - 3:04:56 PM] 2025/11/19 15:04:56 background imports cache refresh starting
+
+[Info  - 3:04:56 PM] 2025/11/19 15:04:56 background refresh finished after 140.25µs
+
+[Info  - 3:05:29 PM] 2025/11/19 15:05:29 background imports cache refresh starting
+
+[Info  - 3:05:29 PM] 2025/11/19 15:05:29 background refresh finished after 130.267µs
+
+[Info  - 3:06:09 PM] 2025/11/19 15:06:09 background imports cache refresh starting
+
+[Info  - 3:06:09 PM] 2025/11/19 15:06:09 background refresh finished after 114.241µs
+
+[Info  - 3:06:45 PM] 2025/11/19 15:06:45 background imports cache refresh starting
+
+[Info  - 3:06:45 PM] 2025/11/19 15:06:45 background refresh finished after 277.013µs
+
+[Info  - 4:00:02 PM] 2025/11/19 16:00:02 go/packages.Load #149
+	view_id="1"
+	snapshot=1123
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=26.614426ms
+
+[Info  - 4:00:02 PM] 2025/11/19 16:00:02 go/packages.Load #150
+	view_id="1"
+	snapshot=1124
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=24.42154ms
+
+[Info  - 4:00:02 PM] 2025/11/19 16:00:02 go/packages.Load #151
+	view_id="1"
+	snapshot=1125
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=28.040881ms
+
+[Info  - 4:00:03 PM] 2025/11/19 16:00:03 go/packages.Load #153
+	view_id="1"
+	snapshot=1127
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=25.374798ms
+
+[Info  - 4:00:05 PM] 2025/11/19 16:00:05 go/packages.Load #154
+	view_id="1"
+	snapshot=1135
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=235.437411ms
+
+[Error - 4:00:05 PM] 2025/11/19 16:00:05 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 4:00:05 PM] 2025/11/19 16:00:05 go/packages.Load #155
+	view_id="1"
+	snapshot=1135
+	directory=/home/basil
+	query=[./]
+	packages=1
+	duration=241.657549ms
+
+[Error - 4:00:07 PM] 2025/11/19 16:00:07 unable to compute deps errors: stat : no such file or directory
+	package="_/home/basil"
+
+[Info  - 4:00:37 PM] 2025/11/19 16:00:37 background imports cache refresh starting
+
+[Info  - 4:00:37 PM] 2025/11/19 16:00:37 background refresh finished after 377.288µs
+
