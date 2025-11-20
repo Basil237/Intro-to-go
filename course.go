@@ -35,3 +35,4 @@ func main() {
 	fmt.Printf("'abc' matched with 'ab': %v\n", isMatchSimple("abc", "ab"))   // false
 	fmt.Printf("'ab' matched with 'a.': %v\n", isMatchSimple("ab", "a."))     // true
 }
+//Added test comment for review
